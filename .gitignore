@@ -1,0 +1,19 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env*
+
+# local helper scripts & Chinese notes (keep public repo clean)
+启动本地预览.bat
+SEO_选词与竞品调研报告.md
+Vercel部署与上线速查.md
