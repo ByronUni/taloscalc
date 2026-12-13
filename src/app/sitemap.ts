@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
 
-const BASE_URL = "https://taloscalc.vercel.app";
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://byronuni.github.io/taloscalc";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [

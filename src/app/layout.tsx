@@ -5,7 +5,7 @@ import { Footer } from "@/components/Footer";
 import { LanguageProvider } from "@/lib/i18n";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://taloscalc.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://byronuni.github.io/taloscalc"),
   title: {
     default: "TalosCalc — Arknights: Endfield Sanity Timer, 120-Pull & Weapon Calculators",
     template: "%s | TalosCalc",
