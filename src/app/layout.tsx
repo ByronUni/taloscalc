@@ -6,6 +6,9 @@ import { LanguageProvider } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://byronuni.github.io/taloscalc"),
+  verification: {
+    google: "SDmSOb6NMc7qHD7aMaviEuX2sjaQn9iBXpslaeXDMyk",
+  },
   title: {
     default: "TalosCalc — Arknights: Endfield Sanity Timer, 120-Pull & Weapon Calculators",
     template: "%s | TalosCalc",
