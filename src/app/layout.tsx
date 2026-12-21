@@ -14,12 +14,14 @@ export const metadata: Metadata = {
     template: "%s | TalosCalc",
   },
   description:
-    "Free browser-side Arknights: Endfield calculators: real-time Sanity recovery timer (7m 12s/pt), 120-pull Chartered Headhunting & Oroberyl planner, and Arsenal Exchange weapon banner odds.",
+    "Free browser-side Arknights: Endfield calculators: 120-pull & Oroberyl cost calculator (60,000 Oroberyl = 120 pulls), real-time Sanity timer (7m 12s/pt), and Arsenal Exchange weapon odds.",
   keywords: [
-    "arknights endfield sanity timer",
-    "arknights endfield sanity calculator",
+    "how many oroberyl for 120 pulls",
+    "how much oroberyl for 120 pulls",
     "arknights endfield 120 pull calculator",
     "arknights endfield oroberyl calculator",
+    "arknights endfield sanity timer",
+    "arknights endfield sanity calculator",
     "arknights endfield weapon banner calculator",
     "endfield arsenal ticket calculator",
   ],

@@ -17,8 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return routes.map((route) => ({
-    url: `${BASE_URL}${route}`,
-    lastModified: new Date("2026-12-13"),
+    url: `${BASE_URL}${route === "" ? "/" : route}`,
+    lastModified: new Date("2026-12-21"),
     changeFrequency: route.includes("calculator") || route.includes("timer") ? "weekly" : "monthly",
     priority: route === "" ? 1.0 : route.includes("timer") || route.includes("calculator") ? 0.9 : 0.4,
   }));

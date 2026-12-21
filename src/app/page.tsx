@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { HomeClient } from "@/components/HomeClient";
 
 export const metadata: Metadata = {
-  title: "Arknights: Endfield Calculators — Sanity Timer, 120-Pull & Weapon Odds",
+  title: "Arknights: Endfield Calculators — 120-Pull Oroberyl (60,000), Sanity & Weapon",
   description:
-    "Fast, 100% browser-side Arknights: Endfield calculators: real-time Sanity recovery timer, 120-pull Chartered Headhunting & Oroberyl planner, and Arsenal Exchange weapon banner odds.",
+    "Fast browser-side Arknights: Endfield calculators: 120-pull & Oroberyl planner (60,000 Oroberyl = 120 pulls), live Sanity recovery timer (7m 12s/pt), and Arsenal Exchange weapon banner odds.",
   alternates: { canonical: "/" },
 };
 
